@@ -21,7 +21,7 @@
         {
             "name": "LATTE",
             "persianName": "کافه لاته",
-            "price": "160,000",
+            "price": "180,000",
             "tarkib": "محتویات: شات اسپرسو، شیر با فوم کم",
             "src": "LATTE.webp"
 
@@ -30,35 +30,35 @@
         {
             "name": "MOCHA",
             "persianName": "کافه موکا",
-            "price": "180,000",
+            "price": "220,000",
             "tarkib": "محتویات: شات اسپرسو، سیروپ شکلات ، شیر با فوم کم",
             "src": "MOCHA.webp"
 
         }, {
             "name": "AMERICANO",
             "persianName": "آمریکانو",
-            "price": "120,000",
+            "price": "130,000",
             "tarkib": "محتویات: شات اسپرسو، آب داغ",
             "src": "AMERICANO.webp"
 
         }, {
             "name": "Espresso Affogato",
             "persianName": "اسپرسو آفوگاتو",
-            "price": "210,000",
+            "price": "240,000",
             "tarkib": "محتویات: اسپرسو، یک اسکوپ بستنی وانیلی",
             "src": "ESPRESSO-AFFOGATO.webp"
 
         }, {
             "name": "CORTADO",
             "persianName": "کورتادو",
-            "price": "150,000",
+            "price": "180,000",
             "tarkib": "محتویات: شات اسپرسو، شیر با فوم کم، طعم دهنده (به درخواست مشتری)",
             "src": "CORTADO.webp"
 
         }, {
             "name": "Espresso Macchiato",
             "persianName": "اسپرسو ماکیاتو",
-            "price": "160,000",
+            "price": "180,000",
             "tarkib": "محتویات: اسپرسو، شیر با فوم زیاد",
             "src": "ESPRESSO-MACCHIATO.webp"
 
@@ -67,28 +67,28 @@
         {
             "name": "CARAMEL MACCHIATO",
             "persianName": "کارامل ماکیاتو",
-            "price": "190,000",
+            "price": "210,000",
             "tarkib": "محتویات: شات اسپرسو، شیر با فوم زیاد، سیروپ کارامل",
             "src": "CARAMEL-MACCHIATO.webp"
 
         }, {
             "name": "CAPPUCCINO",
             "persianName": "کپوچینو",
-            "price": "160,000",
+            "price": "190,000",
             "tarkib": "محتویات: شات اسپرسو، شیر با فوم زیاد",
             "src": "CAPPUCCINO.webp"
 
         }, {
             "name": "HOT CHOCOLATE",
             "persianName": "شکلات داغ",
-            "price": "185,000",
+            "price": "200,000",
             "tarkib": "محتویات: شکلات چیپسی، پودر کاکائو، شیر گرم فوم کم",
             "src": "HOT-CHOCOLATE.webp"
 
         }, {
             "name": "MASALA",
             "persianName": "ماسالا",
-            "price": "140,000",
+            "price": "160,000",
             "tarkib": "محتویات: پودر ماسالا مخصوص کافه ماه (زنجبیل، دارچین، میخک، شکر و ...)، شیر با فوم کم",
             "src": "MASALA.webp"
 
@@ -115,14 +115,14 @@
         {
             "name": "ICED LATTE",
             "persianName": "آیس لاته",
-            "price": "160,000",
+            "price": "170,000",
             "tarkib": "محتویات: شات اسپرسو، شیر سرد، یخ",
             "src": "ICED-LATTE.webp"
         },
         {
             "name": "ICED CARAMEL MACCHIATO",
             "persianName": "آیس کارامل ماکیاتو",
-            "price": "190,000",
+            "price": "200,000",
             "tarkib": "محتویات: شات اسپرسو، سیروپ کارامل، شیر سرد، یخ",
             "src": "ICED-CARAMEL-MACCHIATO.webp"
         },
@@ -131,7 +131,7 @@
         {
             "name": "ICED MOCHA",
             "persianName": "آیس موکا",
-            "price": "200,000",
+            "price": "220,000",
             "tarkib": "محتویات: شات اسپرسو، سیروپ شکلات، شیر سرد، یخ",
             "src": "ICED-MOCHA.webp"
         },
@@ -152,7 +152,7 @@
         {
             "name": "Green Iced Tea",
             "persianName": "آیس تی سبز",
-            "price": "190,000",
+            "price": "210,000",
             "tarkib": "محتویات: چای سبز دم شده،سیروپ موهیتو، یخ",
             "src": "Green-Iced-Tea.webp"
         }
@@ -170,7 +170,7 @@
         {
             "name": "GREEN TEA",
             "persianName": "چای سبز",
-            "price": "100,000",
+            "price": "150,000",
             "tarkib": "محتویات: چای سبز، نبات",
             "src": "GREEN-TEA.webp"
         },
@@ -246,7 +246,7 @@
         {
             "name": "BANANA MILK",
             "persianName": "شیر موز",
-            "price": "1600,000",
+            "price": "160,000",
             "src": "BananaMilk.jpg"
         },
         {
