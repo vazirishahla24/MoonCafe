@@ -122,6 +122,7 @@ fetch("./data.json")
                     <img src="./images/menu/bf/${element.src}">
 
                     <div class="expertise-box-title">
+                        <h4>${element.price}</h4>
                         <h3>${element.persianName}</h3>
                     </div>
 
